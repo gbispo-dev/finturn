@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finturn - Minhas despesas</title>
+  <link rel="icon" href="img/logo.svg">
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Meu arquivo CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+
+  <div class="md:flex">
+
+    <!-- MENU LATERAL -->
+    <aside class="menu-lateral text-white p-5 md:w-60 md:min-h-screen md:flex md:flex-col">
+
+      <div class="flex items-center gap-3">
+        <img src="img/logo.svg" alt="Logo da Finturn" class="w-10 h-10">
+        <span class="text-2xl font-bold">Finturn</span>
+      </div>
+
+      <p class="mt-8 text-xs font-bold uppercase text-slate-300">Controle de gastos</p>
+
+      <nav class="mt-4 flex gap-2 md:flex-col">
+        <a href="#" class="menu-item menu-ativo flex-1">☰ Minhas despesas</a>
+        <a href="#" class="menu-item flex-1">+ Nova despesa</a>
+      </nav>
+
+      <div class="hidden md:flex md:mt-auto items-center gap-3 border-t border-slate-600 pt-5">
+        <span class="avatar">GB</span>
+        <div>
+          <p class="text-sm font-bold">Gabriel Bispo</p>
+          <p class="text-xs text-slate-300">Conta pessoal</p>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- CONTEÚDO -->
+    <div class="flex-1">
+
+      <header class="bg-white px-5 py-4 md:px-10 md:py-6 flex justify-between text-sm text-slate-500">
+        <p>Finanças pessoais / <strong class="text-slate-800">Despesas</strong></p>
+        <p>Outubro de 2026</p>
+      </header>
+
+      <main class="p-5 md:p-10">
+
+        <!-- Título e botão -->
+        <div class="flex flex-col gap-4 md:flex-row md:justify-between md:items-center">
+          <div>
+            <h1 class="text-3xl font-bold">Minhas despesas</h1>
+            <p class="mt-1 text-slate-500">Acompanhe seus registros e mantenha seus gastos organizados.</p>
+          </div>
+          <a href="#" class="botao">+ Nova despesa</a>
+        </div>
+
+        <!-- Cards de resumo -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
+
+          <div class="bg-white rounded-2xl p-6 shadow-sm">
+            <p class="text-xs font-bold uppercase text-slate-500">Total registrado</p>
+            <p class="text-3xl font-bold mt-2">R$ 425,40</p>
+            <p class="text-sm text-slate-500 mt-2">Soma de todas as despesas</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 shadow-sm">
+            <p class="text-xs font-bold uppercase text-slate-500">Despesas</p>
+            <p class="text-3xl font-bold mt-2">4 registros</p>
+            <p class="text-sm text-slate-500 mt-2">Da mais recente para a mais antiga</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 shadow-sm">
+            <p class="text-xs font-bold uppercase text-slate-500">Maior despesa</p>
+            <p class="text-3xl font-bold mt-2">R$ 185,90</p>
+            <p class="text-sm text-slate-500 mt-2">Supermercado · Alimentação</p>
+          </div>
+
+        </section>
+
+        <!-- Histórico de despesas -->
+        <section class="bg-white rounded-2xl p-6 shadow-sm mt-8">
+
+          <div class="flex justify-between items-center">
+            <h2 class="text-xl font-bold">Histórico de despesas</h2>
+            <p class="text-sm text-slate-500">4 despesas</p>
+          </div>
+
+          <!-- No celular a tabela pode ser arrastada para o lado -->
+          <div class="overflow-x-auto mt-4">
+            <table class="w-full text-left text-sm whitespace-nowrap">
+              <thead class="bg-slate-100 text-xs uppercase text-slate-500">
+                <tr>
+                  <th class="p-4">Data</th>
+                  <th class="p-4">Descrição</th>
+                  <th class="p-4">Categoria</th>
+                  <th class="p-4">Valor</th>
+                  <th class="p-4">Ação</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="border-b border-slate-200">
+                  <td class="p-4 text-slate-500">09/10/2026</td>
+                  <td class="p-4 font-bold">Supermercado</td>
+                  <td class="p-4"><span class="etiqueta">Alimentação</span></td>
+                  <td class="p-4 font-bold">R$ 185,90</td>
+                  <td class="p-4"><a href="#" class="link">Detalhes ›</a></td>
+                </tr>
+                <tr class="border-b border-slate-200">
+                  <td class="p-4 text-slate-500">08/10/2026</td>
+                  <td class="p-4 font-bold">Internet residencial</td>
+                  <td class="p-4"><span class="etiqueta">Moradia</span></td>
+                  <td class="p-4 font-bold">R$ 99,90</td>
+                  <td class="p-4"><a href="#" class="link">Detalhes ›</a></td>
+                </tr>
+                <tr class="border-b border-slate-200">
+                  <td class="p-4 text-slate-500">07/10/2026</td>
+                  <td class="p-4 font-bold">Farmácia</td>
+                  <td class="p-4"><span class="etiqueta">Saúde</span></td>
+                  <td class="p-4 font-bold">R$ 64,60</td>
+                  <td class="p-4"><a href="#" class="link">Detalhes ›</a></td>
+                </tr>
+                <tr>
+                  <td class="p-4 text-slate-500">06/10/2026</td>
+                  <td class="p-4 font-bold">Combustível</td>
+                  <td class="p-4"><span class="etiqueta">Transporte</span></td>
+                  <td class="p-4 font-bold">R$ 75,00</td>
+                  <td class="p-4"><a href="#" class="link">Detalhes ›</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+        </section>
+
+        <p class="mt-6 text-sm text-slate-500">Seus registros ficam disponíveis aqui para consulta, edição e exclusão.</p>
+
+      </main>
+    </div>
+
+  </div>
+
+</body>
+</html>
