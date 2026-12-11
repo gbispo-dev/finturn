@@ -1,0 +1,84 @@
+/* =============================================
+   FINTURN - CSS do projeto
+   O layout é feito com as classes do Tailwind
+   no index.html. Aqui ficam a fonte e as cores
+   da identidade visual da Finturn.
+   ============================================= */
+
+/* Fonte Inter (Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+/* ---------- Menu lateral ---------- */
+.menu-lateral {
+  background-color: #142b33;
+}
+
+.menu-item {
+  display: block;
+  padding: 12px 16px;
+  border-radius: 8px;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.menu-item:hover {
+  background-color: #24434c;
+  color: #ffffff;
+}
+
+.menu-ativo {
+  background-color: #24434c;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #24434c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ---------- Botão principal ---------- */
+.botao {
+  background-color: #0d7a6b;
+  color: #ffffff;
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.botao:hover {
+  background-color: #09645a;
+}
+
+/* ---------- Etiqueta de categoria ---------- */
+.etiqueta {
+  display: inline-block;
+  background-color: #e2f3ee;
+  color: #0d7a6b;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ---------- Link "Detalhes" ---------- */
+.link {
+  color: #0d7a6b;
+  font-weight: 700;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
